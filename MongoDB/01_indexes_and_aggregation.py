@@ -3,7 +3,7 @@ Actividad 5 - Unidad 5
 Optimización de rendimiento en MongoDB para Ecommify/Olist.
 
 Este script resume la lógica principal del notebook:
-Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb
+Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb
 
 Modelo usado:
 - products._id -> reviews.product_id

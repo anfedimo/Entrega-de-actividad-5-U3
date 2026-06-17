@@ -115,7 +115,7 @@ Esto demuestra el impacto de `pg_trgm` + GIN para búsquedas flexibles por nombr
 
 | Archivo | Descripción |
 |---|---|
-| `MongoDB/Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb` | Notebook principal ejecutado |
+| `MongoDB/Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb` | Notebook principal ejecutado |
 | `MongoDB/01_indexes_and_aggregation.py` | Script de índices, explain y pipeline |
 | `MongoDB/02_json_schema_validation.py` | Validación JSON Schema |
 | `MongoDB/README_MongoDB.md` | Documentación de implementación |

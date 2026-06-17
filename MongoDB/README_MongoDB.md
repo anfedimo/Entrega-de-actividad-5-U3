@@ -9,7 +9,7 @@ El objetivo es optimizar el rendimiento del catálogo de productos de Ecommify m
 
 | Archivo | Descripción |
 |---|---|
-| `Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb` | Notebook principal con la implementación completa y salidas ejecutadas |
+| `Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb` | Notebook principal con la implementación completa y salidas ejecutadas |
 | `01_indexes_and_aggregation.py` | Script con índices, consultas optimizadas, explain y aggregation pipeline |
 | `02_json_schema_validation.py` | Script con validación JSON Schema para `products` y `reviews` |
 | `README_MongoDB.md` | Documentación de la implementación MongoDB |
@@ -295,7 +295,7 @@ python MongoDB/02_json_schema_validation.py
 La evidencia principal de MongoDB es el notebook:
 
 ```text
-Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb
+Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb
 ```
 
 Este notebook contiene la ejecución completa, tablas comparativas y resultados de optimización.

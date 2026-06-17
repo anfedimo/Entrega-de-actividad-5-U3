@@ -39,7 +39,7 @@ La entrega incluye:
 ├── Documento_Tecnico_Entrega_2.md
 ├── Guion_Video_Entrega_2.md
 ├── MongoDB/
-│   ├── Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb
+│   ├── Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb
 │   ├── 01_indexes_and_aggregation.py
 │   ├── 02_json_schema_validation.py
 │   └── README_MongoDB.md
@@ -116,7 +116,7 @@ Archivos principales:
 
 | Archivo | Descripción |
 |---|---|
-| `MongoDB/Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb` | Notebook principal ejecutado |
+| `MongoDB/Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb` | Notebook principal ejecutado |
 | `MongoDB/01_indexes_and_aggregation.py` | Script de índices, explain y pipeline |
 | `MongoDB/02_json_schema_validation.py` | Script de validación JSON Schema |
 | `MongoDB/README_MongoDB.md` | Documentación específica de MongoDB |
@@ -217,7 +217,7 @@ python MongoDB/02_json_schema_validation.py
 También puede ejecutarse directamente el notebook:
 
 ```text
-MongoDB/Actividad_5_MongoDB_Optimizacion_Ecommify_COMPLETO.ipynb
+MongoDB/Actividad_5_MongoDB_Optimizacion_Ecommify.ipynb
 ```
 
 ---
